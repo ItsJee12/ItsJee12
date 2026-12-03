@@ -4,14 +4,14 @@
 
 ### Flutter Developer | Dart
 
-IT graduate (2024) and Flutter developer interested in building practical, user-focused mobile applications.
+IT  and Flutter developer interested in building practical, user-focused mobile applications.
 
 ### 🛠️ Tech Stack
 - **Languages:** Dart, JavaScript, Python
 - **Mobile:** Flutter
 - **State Management:** Riverpod
 - **Database:** Isar, SQLite
-- **Backend:** Supabase
+- **Backend:** Supabase , Firebase
 - **Tools:** Git, GitHub
 
 ### 🚀 Featured Projects
