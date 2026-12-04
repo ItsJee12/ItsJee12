@@ -7,7 +7,7 @@
 IT  and Flutter developer interested in building practical, user-focused mobile applications.
 
 ### 🛠️ Tech Stack
-- **Languages:** Dart, JavaScript, Python
+- **Languages:** Dart, JavaScript, Python,SQL
 - **Mobile:** Flutter
 - **State Management:** Riverpod
 - **Database:** Isar, SQLite
