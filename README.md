@@ -14,7 +14,17 @@ IT  and Flutter developer interested in building practical, user-focused mobile 
 - **Backend:** Supabase , Firebase
 - **Tools:** Git, GitHub
 
-### 🚀 Featured Projects
+###  Featured Projects
+
+*Hasad | حصاد*
+
+Offline-first Quran circles management application for teachers.
+
+Features attendance tracking, memorization progress, statistics, and AI-powered insights.
+
+Built with Flutter, Riverpod, SQLite (Drift), and Firebase AI.
+
+Developed for the Namkan AI Hackathon.
 
 **My Moments**
 
