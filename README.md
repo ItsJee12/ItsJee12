@@ -21,6 +21,7 @@ IT  and Flutter developer interested in building practical, user-focused mobile 
 <p align="center">
   <img src="image/mockup_dual_iphone_1795799656130.jpg" width="48%">
   <img src="image/hasad_iphone_volcanic_mockup_1795799759891.jpg" width="48%">
+ <img src="image/hasad_iphone_mockup_1795799753326.jpg" width="48%">
 </p>
 
 Offline-first Quran circles management application for teachers.
